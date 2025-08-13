@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Build output
+dist/
+build/
+generate_rsa_key/
+private_key/
+private_key_VTC/
+private_test_key/
+
+# Playwright browsers
+playwright/.cache/
+
+# Docker
+*.pid
+*.tar
